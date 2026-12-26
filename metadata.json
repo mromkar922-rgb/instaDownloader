@@ -1,0 +1,6 @@
+{
+  "name": "instaDownloader",
+  "description": "Clean video and reel downloader powered by ReelVault with native vault library, playback, and web mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
